@@ -1,5 +1,5 @@
 #Flex Radio Services
 
-[REST API](WikiPage)
+[REST API](REST API)
 
 
