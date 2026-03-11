@@ -4,7 +4,7 @@ The service has multiple configuration options to adapt it to your needs. There 
 
 ## Radio Settings
 
-This section defines the radio identifier to connect to and whether to auto connect. The Full Duplex Mute bug logic can be enabled or disabled.
+This section defines the radio identifier to connect to and whether to auto connect. The radio identifier is the same as the radio serial number. The Full Duplex Mute bug logic can be enabled or disabled.
 
 ```json
 "RadioSettings":{
