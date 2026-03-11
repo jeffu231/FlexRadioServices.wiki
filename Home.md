@@ -23,10 +23,11 @@ Provides for a MQTT broker connection to publish some of the core state changes 
 
 ## Full Duplex Mute issue
 
-This voodoo is to work around an issue in the Flex when Full duplex is on the transmitting slice is not muted. If you have split paths on that slice for something like a transverter, you hear own audio delayed. Full duplex should always mute the transmit slice. So the logic checks if Full Duplex is on and the transmitting slice has a different RxAnt and TxAnt, then it mutes the slice on Tx if not muted and restores the state on Rx.
+This voodoo is to work around an issue in the Flex when Full duplex is on, the transmitting slice is not muted. If you have split paths on that slice for a transverter, you will hear own audio delayed when in full duplex. Full duplex should always mute the audio that occurs on the transmit slice. So the logic checks if Full Duplex is on and the transmitting slice has a different RxAnt and TxAnt, then it mutes the slice on Tx if not muted and restores the state on Rx.
 
-This has been written to solve some integration needs and is largely experimental at
-this stage. The code functions for what has been implemented and will likely be expanded upon as further needs arise.
+Use case. 
+
+Flex 6600 connected to a transverter using the split tranvserter ports and using RX_A for the receive path and XVTA for the transmit path. You want to be able to listen on 6M while the radio is transmitting on 2M via the transverter. So you put the radio in full duplex, so that the 6M is not muted when transmitting on 2M. However when you transmit on 2M, the audio from your own signal is not muted because it is being heard on the Rx path.
 
 ## Configuration
 
