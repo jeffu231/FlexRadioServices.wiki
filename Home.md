@@ -23,7 +23,7 @@ Provides for a MQTT broker connection to publish some of the core state changes 
 
 ## Full Duplex Mute issue
 
-This voodoo is to work around an issue in the Flex when Full duplex is on, the transmitting slice is not muted. If you have split paths on that slice for a transverter, you will hear own audio delayed when in full duplex. Full duplex should always mute the audio that occurs on the transmit slice. So the logic checks if Full Duplex is on and the transmitting slice has a different RxAnt and TxAnt, then it mutes the slice on Tx if not muted and restores the state on Rx. This workaround can be enable or disabled in the configuration.
+This voodoo is to work around an issue in the Flex when Full duplex is on, the transmitting slice is not muted. If you have split paths on that slice for a transverter, you will hear own audio delayed when in full duplex. Full duplex should always mute the audio that occurs on the transmit slice. So the logic checks if Full Duplex is on and the transmitting slice has a different RxAnt and TxAnt, then it mutes the slice on Tx if not muted and restores the state on Rx. This workaround can be enabled or disabled in the configuration.
 
 Use case. 
 
