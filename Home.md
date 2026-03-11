@@ -1,6 +1,6 @@
 # Flex Radio Services
 
-An API for integrating with Flex 6xxx radios. May work with 8xxx series, but has not been tested.
+A utility API for integrating with Flex 6xxx radios. May work with 8xxx series, but has not been tested.
 
 ## REST API
 
