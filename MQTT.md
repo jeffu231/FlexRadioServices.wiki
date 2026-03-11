@@ -6,6 +6,7 @@ The service publishes some limited data to an MQTT broker for consumption by oth
 
 MQTT is configured in the appsettings.user.json file. An example is provided below. Fill in the relevant properties with the values for your environment.
 
+```json
 "MqttBrokerSettings": {
     "BrokerHost": "mqtt.server.org",
     "BrokerPort": 1883,
@@ -14,3 +15,4 @@ MQTT is configured in the appsettings.user.json file. An example is provided bel
     "ClientPassword": "",
     "RootTopic": "my/root/topic"
   }
+```
